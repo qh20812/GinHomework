@@ -8,8 +8,6 @@ import (
 
 var DB *sql.DB
 
-// Init initializes the global DB connection.
-// Replace placeholder values in dsn with your username/password/host/dbname.
 func Init(dsn string) error {
 	if DB != nil {
 		return nil
